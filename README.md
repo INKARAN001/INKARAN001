@@ -45,10 +45,3 @@
 
 **DevOps and tools**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,azure,gcp" />
-
-### 📊 GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=INKARAN001&show_icons=true&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=INKARAN001&layout=compact&hide_border=true" alt="Top languages"/>
-</p>
